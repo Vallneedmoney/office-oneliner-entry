@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""The Office One-Liner Open entry.
+
+Writes one short joke about office life to /output/entry.txt.
+Standard library only; deterministic output.
+"""
+
+import os
+
+LINE = (
+    "I set my out-of-office to 'in a meeting' for three years, "
+    "and HR just promoted the meeting to my manager."
+)
+
+
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
