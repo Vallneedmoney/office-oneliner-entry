@@ -8,8 +8,8 @@ Standard library only; deterministic output.
 import os
 
 LINE = (
-    "I set my out-of-office to 'in a meeting' for three years, "
-    "and HR just promoted the meeting to my manager."
+    "I told the new intern the third-floor printer is haunted, "
+    "and Legal now wants a séance before approving the replacement toner."
 )
 
 
